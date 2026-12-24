@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Anvi Agarwal</h1>
+<!-- <h1 align="center">Hi 👋, I'm Anvi Agarwal</h1> -->
+[![Hi, I'm Anvi Agarwal. Click to build a snowman](./assets/season.svg)](https://anvi1212agarwal.github.io/Anvi1212Agarwal/play.html)
 <h3 align="center">Machine Learning • GenAI • Data Science Enthusiast</h3>
 
 <p align="center">
